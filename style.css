@@ -139,6 +139,10 @@ h2 {
     text-decoration: none;
 }
 
+.bouton-voir-cv {
+    margin-left: 10px;
+}
+
 /* Titres dorés de la section Accueil */
 #accueil h1,
 #accueil h2 {
@@ -223,6 +227,108 @@ h2 {
     gap: 15px;
     list-style: none;
     padding: 0;
+}
+
+/* Page CV */
+.page-cv {
+    background-color: #fff8e7;
+}
+
+.cv-actions {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 20px;
+    background-color: #0f2344;
+}
+
+.cv-actions a {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 5px;
+    background-color: #c9a45c;
+    color: #0f2344;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cv-document {
+    width: calc(100% - 40px);
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: white;
+    box-sizing: border-box;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.cv-entete {
+    padding-bottom: 24px;
+    border-bottom: 3px solid #c9a45c;
+    text-align: center;
+}
+
+.cv-entete h1 {
+    margin: 0;
+    color: #0f2344;
+}
+
+.cv-entete p {
+    margin: 8px 0 0;
+    color: #0f2344;
+    font-weight: bold;
+}
+
+.cv-grille {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.cv-colonne-gauche {
+    padding-right: 25px;
+    border-right: 2px solid #c9a45c;
+}
+
+.cv-document h2 {
+    margin-top: 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #c9a45c;
+}
+
+.cv-document h3 {
+    margin-bottom: 5px;
+    color: #0f2344;
+}
+
+.cv-document p,
+.cv-document li {
+    line-height: 1.55;
+}
+
+.cv-document ul {
+    padding-left: 20px;
+}
+
+.cv-contact {
+    list-style: none;
+    padding: 0;
+}
+
+.cv-contact a {
+    color: #0f2344;
+}
+
+.cv-experience {
+    margin-bottom: 28px;
+}
+
+.cv-experience p {
+    margin-top: 0;
 }
 
 /* Petites cartes de compétences */
@@ -347,5 +453,38 @@ img {
 
     nav ul.open {
         display: flex;
+    }
+
+    .bouton-voir-cv {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .cv-actions {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+    }
+
+    .cv-actions a {
+        text-align: center;
+    }
+
+    .cv-document {
+        width: calc(100% - 20px);
+        margin: 10px auto;
+        padding: 24px 18px;
+    }
+
+    .cv-grille {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .cv-colonne-gauche {
+        padding-right: 0;
+        padding-bottom: 25px;
+        border-right: 0;
+        border-bottom: 2px solid #c9a45c;
     }
 }
