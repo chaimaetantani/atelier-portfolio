@@ -1,0 +1,351 @@
+/* Style de la page */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e7;
+    margin: 0;
+}
+
+/* Style de l'en-tête */
+header {
+    background-color: #0f2344;
+    color: white;
+}
+
+/* Suppression de l'espace entre le menu et l'Accueil */
+header h1 {
+    margin: 0;
+}
+
+/* Menu fixe sur une seule bande */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0f2344;
+    z-index: 1000;
+}
+
+/* Contenu du menu */
+.nav-contenu {
+    display: flex;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+/* Logo doré */
+.logo {
+    color: #c9a45c;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Liste du menu */
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+/* Couleur des liens du menu */
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Couleur dorée au survol des liens */
+nav a:hover {
+    color: #c9a45c;
+}
+
+/* Lien de la section visible */
+nav a.active {
+    color: #c9a45c;
+}
+
+/* Bouton doré Télécharger CV */
+.bouton-cv {
+    background-color: #c9a45c;
+    color: #0f2344 !important;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* Bouton du menu sur téléphone */
+.menu-toggle {
+    display: none;
+}
+
+/* Couleur des titres de section */
+h2 {
+    color: #0f2344;
+}
+
+/* Titres avec espace pour le menu fixe */
+section[id],
+h2 {
+    scroll-margin-top: 90px;
+}
+
+/* Fond de la section Accueil avec voile bleu marine */
+#accueil {
+    background-image: linear-gradient(rgba(15, 35, 68, 0.75), rgba(15, 35, 68, 0.75)), url("images/fond.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Mise en page de la section Accueil */
+.accueil-contenu {
+    display: flex;
+    align-items: center;
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    gap: 50px;
+    box-sizing: border-box;
+}
+
+/* Photo agrandie avec bordure dorée */
+.accueil-contenu > img {
+    width: 320px;
+    border: 4px solid #c9a45c;
+    border-radius: 50%;
+}
+
+/* Texte de la section Accueil */
+.accueil-texte {
+    color: white;
+}
+
+/* Bouton Découvrir mon parcours */
+.bouton-decouvrir {
+    display: inline-block;
+    background-color: #c9a45c;
+    color: #0f2344;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Titres dorés de la section Accueil */
+#accueil h1,
+#accueil h2 {
+    color: #c9a45c;
+}
+
+/* Titre Accueil masqué */
+#accueil > h2 {
+    display: none;
+}
+
+/* Nom agrandi */
+#accueil h1 {
+    font-size: 42px;
+}
+
+/* Contenu centré des sections */
+.section-contenu {
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* Carte blanche pour À propos */
+.carte-apropos {
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+}
+
+/* Cartes Formation et Expériences côte à côte */
+.timeline-cartes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* Carte de chronologie */
+.carte-timeline {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Liste chronologique */
+.carte-timeline ul {
+    list-style: none;
+    padding-left: 20px;
+    border-left: 2px solid #0f2344;
+}
+
+/* Points dorés de la chronologie */
+.carte-timeline li {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+/* Point doré placé sur la ligne */
+.carte-timeline li::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background-color: #c9a45c;
+    border-radius: 50%;
+}
+
+/* Grille des compétences */
+.competences-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+/* Petites cartes de compétences */
+.competences-grille li {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Langues sous les compétences */
+.langues-liste {
+    list-style: none;
+    padding: 0;
+}
+
+/* Cartes des langues */
+.langues-liste li {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Carte du Projet PFE */
+.projet-carte {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Photo du Projet PFE */
+.projet-carte > img {
+    width: 45%;
+}
+
+/* Texte du Projet PFE */
+.projet-texte {
+    width: 55%;
+}
+
+/* Contact sur fond bleu marine */
+#contact {
+    background-color: #0f2344;
+    color: white;
+}
+
+/* Texte du contact en blanc */
+#contact h2,
+#contact a {
+    color: white;
+}
+
+/* Pied de page bleu marine */
+footer {
+    background-color: #0f2344;
+    color: white;
+    text-align: center;
+    padding: 10px 20px 0;
+}
+
+/* Suppression de la bande claire au-dessus du pied de page */
+footer p {
+    margin: 0;
+}
+
+/* Adaptation des images au téléphone */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mise en page mobile */
+@media (max-width: 600px) {
+    .accueil-contenu {
+        flex-direction: column;
+    }
+
+    .timeline-cartes {
+        grid-template-columns: 1fr;
+    }
+
+    .projet-carte {
+        flex-direction: column;
+    }
+
+    .projet-carte > img,
+    .projet-texte {
+        width: 100%;
+    }
+
+    .competences-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-contenu {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+        background-color: #c9a45c;
+        color: #0f2344;
+        border: 0;
+        padding: 8px 12px;
+        border-radius: 5px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+}
