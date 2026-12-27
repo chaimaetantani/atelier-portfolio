@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio de Chaimae Tantani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- En-tête du portfolio -->
+    <header>
+        <h1>Portfolio de Chaimae Tantani</h1>
+    </header>
+
+    <!-- Menu de navigation vers les différentes sections -->
+    <nav>
+        <div class="nav-contenu">
+            <a class="logo" href="#accueil">CT</a>
+            <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">Menu</button>
+            <ul id="menu-liens">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projet">Projet</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a class="bouton-cv" href="cv.pdf" download>Télécharger CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section d'accueil -->
+    <section id="accueil">
+        <h2>Accueil</h2>
+        <div class="accueil-contenu">
+            <img src="images/photo.jpeg" alt="Photo de Chaimae Tantani" width="250">
+            <div class="accueil-texte">
+                <h1>Chaimae Tantani</h1>
+                <p>Étudiante en 1re année de Master Management Industriel et Ingénierie.</p>
+                <p>Technicienne spécialisée en logistique.</p>
+                <a class="bouton-decouvrir" href="#formation">Découvrir mon parcours</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section-contenu carte-apropos">
+        <h2>À propos</h2>
+        <p>Motivée et rigoureuse, je souhaite mettre mes compétences en gestion des stocks et en amélioration des processus logistiques au service d'une entreprise.</p>
+    </section>
+
+    <!-- Sections Formation et Expériences -->
+    <div class="timeline-cartes">
+        <section id="formation" class="carte-timeline">
+            <h2>Formation</h2>
+            <ul>
+                <li>2026 - en cours : Master Management Industriel et Ingénierie (1re année)</li>
+                <li>2025-2026 : Licence Pro Génie Industriel et Logistique, EST Casablanca</li>
+                <li>2017-2019 : DUT Gestion Logistique et Transport, EST Fès</li>
+                <li>2017 : Baccalauréat Sciences Physiques, lycée Ibn Haytam, Fès</li>
+            </ul>
+        </section>
+
+        <section id="experiences" class="carte-timeline">
+            <h2>Expériences</h2>
+            <ul>
+                <li>Avril-juin 2026 : Stage de fin d'études, CENTRELEC (service logistique)</li>
+                <li>2020-2025 : Gérante, bijouterie Anoor</li>
+                <li>Mars-avril 2020 : Stage technique, SNTL (facturation et administratif)</li>
+                <li>Avril-mai 2019 : Stage technique, CHU (logistique et maintenance)</li>
+                <li>Août 2018 : Stage d'observation, ONCF</li>
+                <li>Juillet 2018 : Stage d'observation, ONEE</li>
+            </ul>
+            <img src="images/entrepot.jpg" alt="Entrepôt">
+        </section>
+    </div>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section-contenu">
+        <h2>Compétences</h2>
+        <ul class="competences-grille">
+            <li>Gestion des stocks</li>
+            <li>Gestion des approvisionnements</li>
+            <li>Optimisation des processus</li>
+            <li>Calcul des coûts</li>
+            <li>PDCA</li>
+            <li>5S</li>
+            <li>QQOQCP</li>
+            <li>Ishikawa</li>
+            <li>5 Pourquoi</li>
+            <li>DMAIC</li>
+            <li>Word</li>
+            <li>Excel</li>
+            <li>PowerPoint</li>
+            <li>MS Project</li>
+            <li>ERP E2</li>
+        </ul>
+
+        <h2>Langues</h2>
+        <ul class="langues-liste competences-grille">
+            <li>Arabe (maternelle)</li>
+            <li>Français (bon niveau)</li>
+            <li>Anglais (débutant)</li>
+        </ul>
+    </section>
+
+    <!-- Section Projet PFE -->
+    <section id="projet" class="section-contenu">
+        <div class="projet-carte">
+            <img src="images/pda.jpg" alt="PDA">
+            <div class="projet-texte">
+                <h2>Projet PFE (CENTRELEC)</h2>
+                <p>Analyse de la gestion des stocks et proposition d'intégration de PDA pour améliorer la traçabilité et la fiabilité.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <div class="section-contenu">
+            <h2>Contact</h2>
+            <ul>
+                <li><a href="tel:0639394604">0639394604</a></li>
+                <li><a href="mailto:chaimaetantani2@gmail.com">chaimaetantani2@gmail.com</a></li>
+                <li>Fès, Maroc</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Portfolio de Chaimae Tantani</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
